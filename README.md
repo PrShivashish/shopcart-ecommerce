@@ -1,3 +1,21 @@
+<!-- project-guide -->
+# ShopCart · Multi-vendor commerce
+
+[Browse source](https://github.com/PrShivashish/shopcart-ecommerce/tree/main) · [Commit history](https://github.com/PrShivashish/shopcart-ecommerce/commits/main/)
+
+Trace a cart item from the storefront into the order data model, then compare the shopper and seller views. Use local setup instructions and test payment details only.
+
+<details>
+<summary><strong>Follow the implementation</strong></summary>
+
+[app](./app) → [components](./components) → [lib](./lib)
+
+</details>
+
+<!-- /project-guide -->
+
+---
+
 # 🛍️ ShopCart – Multi-Vendor E-Commerce Platform
 
 > **A comprehensive, production-ready e-commerce marketplace enabling multiple vendors to operate on a unified platform with real-time analytics, AI-powered recommendations, and seamless payment processing.**
